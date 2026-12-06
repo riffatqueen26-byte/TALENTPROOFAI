@@ -1,0 +1,777 @@
+
+/* =====================================
+   TALENTPROOF AI - DASHBOARD CSS
+   MODERN ORANGE THEME
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    /* FUTURE 2050 DASHBOARD THEME */
+
+    --bg-dark: #090D18;
+    --card-bg: #151D2E;
+    --card-border: rgba(0, 229, 255, 0.18);
+
+    /* BRAND COLORS */
+    --orange: #FF8A24;
+    --orange-light: #FFB45E;
+
+    /* FUTURISTIC ACCENTS */
+    --cyan: #00E5FF;
+    --purple: #A78BFA;
+    --pink: #FF4FD8;
+
+    /* TEXT */
+    --white: #F4F7FF;
+    --text-light: #A7B1C5;
+
+    /* GRADIENT */
+    --gradient: linear-gradient(
+        110deg,
+        #FF8A24,
+        #FF4FD8,
+        #00E5FF
+    );
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg-dark);
+    color: var(--white);
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.dashboard-header {
+    width: 100%;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #282A2E;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.dashboard-header h2 {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.dashboard-header h2 span {
+    color: var(--orange);
+}
+
+#logoutBtn {
+    padding: 11px 25px;
+    border: none;
+    border-radius: 8px;
+    background: var(--gradient);
+    color: #202124;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#logoutBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(242, 140, 40, 0.35);
+}
+
+/* MAIN CONTAINER */
+
+.dashboard-container {
+    width: 86%;
+    max-width: 1250px;
+    margin: 45px auto;
+}
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    padding: 45px;
+    border-radius: 18px;
+    background: linear-gradient(
+        120deg,
+        #34363A,
+        #414348,
+        #4A3A2B
+    );
+    border: 1px solid var(--card-border);
+    margin-bottom: 35px;
+}
+
+.welcome-section h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.welcome-section p {
+    color: var(--text-light);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* STATS */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 50px;
+}
+
+.stat-card {
+    padding: 30px 20px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 14px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--orange);
+}
+
+.stat-card h3 {
+    font-size: 36px;
+    color: var(--orange);
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    color: var(--text-light);
+    font-size: 15px;
+}
+
+/* SKILLS SECTION */
+
+.skills-section h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--orange);
+    box-shadow: 0 10px 30px rgba(242, 140, 40, 0.12);
+}
+
+.skill-card h3 {
+    font-size: 21px;
+    margin-bottom: 14px;
+    color: var(--white);
+}
+
+.skill-card p {
+    color: var(--text-light);
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.skill-card button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: var(--gradient);
+    color: #202124;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.skill-card button:hover {
+    transform: scale(1.04);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .dashboard-container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .dashboard-header {
+        padding: 18px 5%;
+    }
+
+    .dashboard-header h2 {
+        font-size: 19px;
+    }
+
+    .welcome-section {
+        padding: 28px 22px;
+    }
+
+    .welcome-section h1 {
+        font-size: 25px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 400px) {
+    .dashboard-header h2 {
+        font-size: 16px;
+    }
+
+    #logoutBtn {
+        padding: 9px 15px;
+    }
+
+    .welcome-section h1 {
+        font-size: 22px;
+    }
+}
+
+/* =========================
+   TALENTPROOF AI FOOTER
+========================= */
+
+.footer {
+    width: 100%;
+    background: #202124;
+    border-top: 1px solid var(--card-border);
+    padding: 35px 0 20px;
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+/* Footer Logo */
+
+.footer .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--white);
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.footer .logo-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--orange);
+    color: #202124;
+    border-radius: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.footer .accent {
+    color: var(--orange);
+}
+
+/* Tagline */
+
+.footer-content > p {
+    color: var(--text-light);
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Footer Links */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin: 8px 0;
+}
+
+.footer-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--orange);
+}
+
+/* Copyright */
+
+.footer-bottom {
+    width: 100%;
+    border-top: 1px solid var(--card-border);
+    padding-top: 18px;
+    margin-top: 10px;
+    color: var(--text-light);
+    font-size: 13px;
+}
+
+/* Responsive Footer */
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 30px 15px 18px;
+    }
+
+    .footer .logo {
+        font-size: 20px;
+    }
+
+    .footer-links {
+        gap: 15px 22px;
+    }
+
+    .footer-links a {
+        font-size: 13px;
+    }
+
+    .footer-content > p {
+        font-size: 13px;
+    }
+}
+/* =================================
+   TALENTPROOF AI BRAND LOGO
+================================= */
+
+.brand-logo-icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 10px;
+    flex-shrink: 0;
+    display: block;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.logo .accent {
+    color: #F28C28 !important;
+}
+
+/* Dashboard Header Logo */
+
+.dashboard-header .logo {
+    color: #F8F7F2;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+/* Footer Logo */
+
+.footer .brand-logo-icon {
+    width: 52px;
+    height: 52px;
+}
+
+/* ==========================================
+   TALENTPROOF AI - FUTURE 2050 DASHBOARD
+========================================== */
+
+/* BACKGROUND */
+
+body {
+    background:
+        radial-gradient(circle at 10% 10%, #00E5FF12, transparent 30%),
+        radial-gradient(circle at 90% 35%, #A78BFA12, transparent 35%),
+        #090D18;
+    color: #F4F7FF;
+}
+
+/* HEADER */
+
+.dashboard-header {
+    background: rgba(17, 24, 39, 0.90);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(0, 229, 255, 0.20);
+    box-shadow: 0 5px 30px #00000030;
+}
+
+.dashboard-header h2 span {
+    background: linear-gradient(110deg, #FF8A24, #FF4FD8, #00E5FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+#logoutBtn {
+    background: linear-gradient(110deg, #FF8A24, #FF4FD8, #00E5FF);
+    color: #090D18;
+    box-shadow: 0 0 18px #FF8A2430;
+}
+
+#logoutBtn:hover {
+    box-shadow: 0 0 20px #FF8A2480, 0 0 30px #00E5FF30;
+}
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 90% 20%, #00E5FF25, transparent 35%),
+        radial-gradient(circle at 10% 90%, #FF8A2425, transparent 40%),
+        linear-gradient(125deg, #151D2E, #202C42);
+    border: 1px solid rgba(0, 229, 255, 0.30);
+    box-shadow: 0 12px 40px #00000035;
+}
+
+.welcome-section::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    right: -70px;
+    top: -80px;
+    border: 1px solid #00E5FF35;
+    border-radius: 50%;
+    box-shadow: 0 0 35px #00E5FF20;
+    pointer-events: none;
+}
+
+.welcome-section h1 {
+    background: linear-gradient(110deg, #F4F7FF, #FFB45E, #00E5FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* STAT CARDS */
+
+.stat-card {
+    background: linear-gradient(145deg, #151D2E, #101827);
+    border: 1px solid rgba(0, 229, 255, 0.20);
+    box-shadow: 0 8px 30px #00000025;
+    backdrop-filter: blur(12px);
+}
+
+.stat-card:hover {
+    transform: translateY(-7px);
+    border-color: #00E5FF;
+    box-shadow: 0 0 22px #00E5FF20, 0 12px 30px #00000035;
+}
+
+.stat-card h3 {
+    background: linear-gradient(110deg, #FF8A24, #FF4FD8, #00E5FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+}
+
+/* SKILLS SECTION */
+
+.skills-section h2 {
+    color: #F4F7FF;
+}
+
+.skill-card {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(145deg, #151D2E, #101827);
+    border: 1px solid rgba(0, 229, 255, 0.20);
+    box-shadow: 0 8px 30px #00000025;
+    backdrop-filter: blur(12px);
+}
+
+.skill-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: linear-gradient(180deg, #FF8A24, #FF4FD8, #00E5FF);
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    background: #202C42;
+    border-color: #00E5FF;
+    box-shadow: 0 0 22px #00E5FF20, 0 12px 30px #00000035;
+}
+
+.skill-card h3 {
+    color: #F4F7FF;
+}
+
+.skill-card button {
+    background: linear-gradient(110deg, #FF8A24, #FF4FD8, #00E5FF);
+    color: #090D18;
+    box-shadow: 0 0 15px #FF8A2425;
+}
+
+.skill-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px #00E5FF45;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #111827;
+    border-top: 1px solid rgba(0, 229, 255, 0.20);
+}
+
+.footer .logo {
+    color: #F4F7FF;
+}
+
+.footer .accent {
+    color: #FF8A24 !important;
+}
+
+.footer .footer-links a {
+    color: #A7B1C5;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer .footer-links a:hover {
+    color: #00E5FF;
+    text-shadow: 0 0 12px #00E5FF60;
+}
+
+.footer-bottom {
+    border-top-color: rgba(0, 229, 255, 0.18);
+}
+
+/* SMOOTH TRANSITIONS */
+
+.stat-card,
+.skill-card,
+.skill-card button,
+#logoutBtn {
+    transition: all 0.3s ease;
+}
+
+/* ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #00E5FF;
+    outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    .welcome-section::after {
+        width: 120px;
+        height: 120px;
+        right: -55px;
+        top: -55px;
+    }
+
+    .stat-card:hover,
+    .skill-card:hover {
+        transform: translateY(-3px);
+    }
+}
+
+.intelligence-promo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 28px;
+    margin: 30px 0;
+    background: #1c1c1c;
+    border: 1px solid #444;
+    border-left: 4px solid #ff8a24;
+    border-radius: 14px;
+}
+
+.intelligence-label {
+    color: #ff9b42;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.intelligence-promo h2 {
+    color: #fff;
+    margin: 12px 0;
+}
+
+.intelligence-promo p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.intelligence-btn {
+    display: inline-block;
+    background: #ff8a24;
+    color: #171717;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+@media (max-width: 650px) {
+    .intelligence-promo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .intelligence-btn {
+        white-space: normal;
+    }
+}
+
+/* AI CAREER PREDICTOR CARD */
+
+.career-predictor-card {
+    border: 1px solid rgba(255, 150, 56, 0.4);
+    background: linear-gradient(
+        145deg,
+        #172338,
+        #121c2d
+    );
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.career-predictor-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff9638;
+    box-shadow: 0 10px 30px rgba(255, 150, 56, 0.12);
+}
+
+.career-predictor-card h3 {
+    color: #ffffff;
+    margin: 12px 0;
+}
+
+.career-predictor-card p {
+    color: #aab5c9;
+    font-size: 14px;
+}
+
+.career-predictor-card .feature-btn {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 10px 16px;
+    background: linear-gradient(
+        110deg,
+        #ff9638,
+        #ed4fc4
+    );
+    color: #080d19;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 800;
+}
+
+.feature-badge {
+    color: #20c9e8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+/* ==========================================
+   DIGITAL SKILL PASSPORT CARD
+========================================== */
+
+.digital-passport-card {
+    border: 1px solid rgba(32, 201, 232, 0.4);
+    background: linear-gradient(
+        145deg,
+        #172338,
+        #121c2d
+    );
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.digital-passport-card:hover {
+    transform: translateY(-5px);
+    border-color: #20c9e8;
+    box-shadow: 0 10px 30px rgba(32, 201, 232, 0.12);
+}
+
+.digital-passport-card h3 {
+    color: #ffffff;
+    margin: 12px 0;
+}
+
+.digital-passport-card p {
+    color: #aab5c9;
+    font-size: 14px;
+}
+
+.digital-passport-card .feature-btn {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 10px 16px;
+    background: linear-gradient(
+        110deg,
+        #20c9e8,
+        #ff9638
+    );
+    color: #080d19;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 800;
+}
+
+.digital-passport-card .feature-badge {
+    color: #20c9e8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}

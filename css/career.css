@@ -1,0 +1,510 @@
+
+/* ==========================================
+   TALENTPROOF AI
+   AI CAREER PREDICTOR 2050
+   FUTURE TECHNOLOGY THEME
+========================================== */
+
+:root {
+    --bg: #080d19;
+    --panel: #121c2d;
+    --panel-light: #172338;
+
+    --orange: #ff9638;
+    --orange-light: #ffb15c;
+    --pink: #ed4fc4;
+    --cyan: #20c9e8;
+
+    --text: #f5f7ff;
+    --muted: #aab5c9;
+    --border: #20364b;
+
+    --gradient: linear-gradient(
+        110deg,
+        #ff9638,
+        #ed4fc4,
+        #20c9e8
+    );
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 15% 5%, #172b43 0, transparent 35%),
+        radial-gradient(circle at 90% 20%, #251b3d 0, transparent 30%),
+        var(--bg);
+
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* TOP NAVIGATION */
+
+.topbar {
+    min-height: 75px;
+    padding: 14px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(8, 13, 25, 0.92);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.brand-logo {
+    width: 43px;
+    height: 43px;
+    object-fit: contain;
+}
+
+.brand-name {
+    color: white;
+}
+
+.proof {
+    color: var(--orange);
+}
+
+.back-btn {
+    text-decoration: none;
+    color: var(--text);
+    padding: 9px 18px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    border-color: var(--orange);
+    color: var(--orange);
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 88%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 45px 0 65px;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 55px 15px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--cyan);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 56px);
+    line-height: 1.2;
+    font-weight: 900;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero > p {
+    max-width: 700px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.student-line {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    color: var(--orange-light);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* PANELS */
+
+.panel {
+    background: linear-gradient(
+        145deg,
+        rgba(23, 35, 56, 0.97),
+        rgba(18, 28, 45, 0.97)
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+/* INTRODUCTION */
+
+.intro-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+    border-left: 4px solid var(--orange);
+}
+
+.intro-card h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.intro-card p {
+    color: var(--muted);
+    max-width: 780px;
+}
+
+.future-icon {
+    font-size: 65px;
+    min-width: 85px;
+    text-align: center;
+}
+
+/* PREDICTION */
+
+.prediction-section {
+    margin-bottom: 45px;
+    text-align: center;
+    padding: 40px 25px;
+}
+
+.prediction-section h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.prediction-section > p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+/* BUTTONS */
+
+.primary-btn {
+    display: inline-block;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 25px;
+
+    color: #111827;
+    background: var(--gradient);
+
+    font-size: 14px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(237, 79, 196, 0.22);
+}
+
+.primary-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* SECTIONS */
+
+.section {
+    margin-top: 55px;
+}
+
+.section-heading {
+    margin-bottom: 24px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* READINESS */
+
+.readiness-card {
+    text-align: center;
+    padding: 40px 25px;
+}
+
+.readiness-score {
+    font-size: 65px;
+    font-weight: 900;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 5px;
+}
+
+.readiness-card h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.readiness-card p {
+    color: var(--muted);
+}
+
+.progress-track {
+    height: 12px;
+    max-width: 650px;
+    margin: 25px auto 0;
+    background: #26354a;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0;
+    height: 100%;
+    background: var(--gradient);
+    border-radius: 20px;
+    transition: width 1s ease;
+}
+
+/* CAREER AND SKILL GRIDS */
+
+.career-grid,
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.career-card,
+.skill-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 24px;
+    transition: 0.3s;
+}
+
+.career-card:hover,
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--orange);
+    box-shadow: 0 10px 30px rgba(255, 150, 56, 0.08);
+}
+
+.career-card h3,
+.skill-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.career-card p,
+.skill-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.match-score {
+    display: inline-block;
+    color: var(--orange-light);
+    font-size: 23px;
+    font-weight: 900;
+    margin: 10px 0;
+}
+
+.career-tag {
+    display: inline-block;
+    padding: 5px 11px;
+    margin: 5px 4px 0 0;
+    border: 1px solid rgba(32, 201, 232, 0.3);
+    background: rgba(32, 201, 232, 0.08);
+    color: var(--cyan);
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+/* ROADMAP */
+
+.roadmap-list {
+    display: grid;
+    gap: 15px;
+}
+
+.roadmap-item {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--pink);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.roadmap-item h3 {
+    color: var(--orange-light);
+    margin-bottom: 7px;
+}
+
+.roadmap-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* DOWNLOAD AREA */
+
+.download-area {
+    margin-top: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.download-area h2 {
+    margin-bottom: 5px;
+}
+
+/* MESSAGES */
+
+.message-card {
+    text-align: center;
+    padding: 25px;
+    margin: 25px 0;
+    background: var(--panel);
+    border: 1px solid var(--cyan);
+    border-radius: 12px;
+    color: var(--cyan);
+}
+
+.message-card.error {
+    border-color: #ff6464;
+    color: #ff8585;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 25px 15px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 92%;
+        padding-top: 25px;
+    }
+
+    .hero {
+        padding: 35px 5px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .intro-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .career-grid,
+    .skill-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .download-area {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .download-area .primary-btn {
+        width: 100%;
+    }
+
+    .topbar {
+        padding: 12px 4%;
+    }
+
+    .brand {
+        font-size: 14px;
+        gap: 7px;
+    }
+
+    .brand-logo {
+        width: 35px;
+        height: 35px;
+    }
+
+    .back-btn {
+        font-size: 12px;
+        padding: 7px 11px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+
+    .prediction-section h2,
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .student-line {
+        gap: 10px;
+    }
+}

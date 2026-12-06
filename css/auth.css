@@ -1,0 +1,394 @@
+
+/* ==========================================
+   TALENTPROOF AI — FUTURE 2050 AUTHENTICATION
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --space-black: #090D18;
+    --cyber-charcoal: #151D2E;
+    --neon-orange: #FF8A24;
+    --electric-cyan: #00E5FF;
+    --holographic-purple: #A78BFA;
+    --neon-pink: #FF4FD8;
+    --starlight-white: #F4F7FF;
+    --muted-text: #A7B1C5;
+
+    --future-gradient: linear-gradient(
+        110deg,
+        #FF8A24,
+        #FF4FD8,
+        #00E5FF
+    );
+}
+
+/* BODY */
+
+body {
+    font-family: Arial, sans-serif;
+
+    background:
+        radial-gradient(
+            circle at 15% 15%,
+            rgba(0, 229, 255, 0.12),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 85%,
+            rgba(167, 139, 250, 0.13),
+            transparent 35%
+        ),
+        var(--space-black);
+
+    color: var(--starlight-white);
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+
+    overflow-x: hidden;
+}
+
+/* MAIN CONTAINER */
+
+.auth-container {
+    width: 100%;
+    max-width: 440px;
+
+    margin: auto;
+
+    padding: 35px;
+
+    background: rgba(21, 29, 46, 0.92);
+
+    border: 1px solid rgba(0, 229, 255, 0.3);
+    border-radius: 22px;
+
+    box-shadow:
+        0 0 25px rgba(0, 229, 255, 0.08),
+        0 0 55px rgba(167, 139, 250, 0.08),
+        0 25px 70px rgba(0, 0, 0, 0.5);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    transition: 0.35s ease;
+}
+
+.auth-container:hover {
+    border-color: rgba(0, 229, 255, 0.55);
+
+    box-shadow:
+        0 0 30px rgba(0, 229, 255, 0.13),
+        0 0 65px rgba(255, 79, 216, 0.08);
+}
+
+/* LOGO */
+
+.logo {
+    text-align: center;
+
+    font-size: 27px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 12px;
+
+    color: var(--starlight-white);
+}
+
+.logo span {
+    background: var(--future-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+}
+
+/* SUBTITLE */
+
+.subtitle {
+    text-align: center;
+
+    color: var(--muted-text);
+
+    font-size: 14px;
+
+    margin-bottom: 28px;
+}
+
+/* LOGIN SIGNUP TABS */
+
+.tabs {
+    display: flex;
+
+    width: 100%;
+
+    background: var(--space-black);
+
+    border: 1px solid rgba(167, 139, 250, 0.2);
+
+    border-radius: 10px;
+
+    padding: 5px;
+
+    margin-bottom: 25px;
+}
+
+.tabs button {
+    width: 50%;
+
+    padding: 12px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: transparent;
+
+    color: var(--muted-text);
+
+    cursor: pointer;
+
+    font-weight: bold;
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+.tabs button:hover {
+    color: var(--electric-cyan);
+}
+
+.tabs button.active {
+    background: var(--future-gradient);
+
+    color: var(--space-black);
+
+    box-shadow: 0 0 18px rgba(0, 229, 255, 0.2);
+}
+
+/* FORM */
+
+.form-group {
+    width: 100%;
+
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: var(--starlight-white);
+}
+
+input {
+    display: block;
+
+    width: 100%;
+
+    padding: 14px;
+
+    background: rgba(9, 13, 24, 0.95);
+
+    border: 1px solid rgba(167, 139, 250, 0.3);
+
+    border-radius: 10px;
+
+    color: var(--starlight-white);
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.3s ease;
+}
+
+input::placeholder {
+    color: #748098;
+}
+
+input:focus {
+    border-color: var(--electric-cyan);
+
+    box-shadow:
+        0 0 0 2px rgba(0, 229, 255, 0.12),
+        0 0 15px rgba(0, 229, 255, 0.12);
+}
+
+/* SUBMIT BUTTON */
+
+.submit-btn {
+    display: block;
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: var(--future-gradient);
+
+    color: var(--space-black);
+
+    font-size: 15px;
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    margin-top: 8px;
+
+    box-shadow: 0 0 18px rgba(255, 138, 36, 0.2);
+
+    transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 22px rgba(255, 138, 36, 0.3),
+        0 0 30px rgba(0, 229, 255, 0.15);
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+/* MESSAGES */
+
+.message {
+    display: none;
+
+    margin-top: 18px;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+.message.success {
+    display: block;
+
+    background: rgba(18, 59, 50, 0.85);
+
+    color: #72E6B2;
+
+    border: 1px solid rgba(114, 230, 178, 0.35);
+}
+
+.message.error {
+    display: block;
+
+    background: rgba(66, 31, 43, 0.85);
+
+    color: #FF9EAD;
+
+    border: 1px solid rgba(255, 158, 173, 0.35);
+}
+
+/* BACK LINK */
+
+.back-link {
+    display: block;
+
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: var(--electric-cyan);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+.back-link:hover {
+    color: var(--neon-pink);
+
+    text-decoration: none;
+
+    text-shadow: 0 0 10px rgba(255, 79, 216, 0.5);
+}
+
+/* HIDE FORM */
+
+.hidden {
+    display: none !important;
+}
+
+/* ACCESSIBILITY */
+
+button:focus-visible,
+input:focus-visible,
+.back-link:focus-visible {
+    outline: 2px solid var(--electric-cyan);
+    outline-offset: 3px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .auth-container {
+        padding: 25px 20px;
+
+        border-radius: 18px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    input {
+        padding: 13px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
