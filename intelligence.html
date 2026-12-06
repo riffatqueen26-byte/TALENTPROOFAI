@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Intelligence | TALENTPROOF AI</title>
+    <link rel="stylesheet" href="css/intelligence.css">
+</head>
+<body>
+
+
+<header class="topbar">
+    <a href="dashboard.html" class="brand">
+    <img src="images/favicon.png" alt="TALENTPROOF AI Logo" class="brand-logo">
+    <span class="brand-name">TALENT<span class="proof">PROOF</span> AI</span>
+</a>
+
+    <a href="dashboard.html" class="back-btn">← Dashboard</a>
+</header>
+
+
+<main class="container">
+
+    <section class="hero">
+        <span class="eyebrow">FUTURE 2050 • CAREER ANALYTICS</span>
+        <h1>Skill Intelligence <span>Report</span></h1>
+        <p>Your performance, strengths and personalized learning roadmap.</p>
+        <div class="student-line">
+            <span id="studentName">Loading student...</span>
+            <span id="reportDate"></span>
+        </div>
+    </section>
+
+    <div id="loadingState" class="message-card">
+        Analysing your assessment performance...
+    </div>
+
+    <div id="errorState" class="message-card error hidden"></div>
+
+    <div id="reportContent" class="hidden">
+
+        <section class="overview-grid">
+            <article class="panel main-score">
+                <p class="small-heading">OVERALL SKILL INTELLIGENCE</p>
+                <div class="score-number" id="overallScore">--%</div>
+                <p id="overallMessage">Your overall performance</p>
+                <div class="progress-track">
+                    <div id="overallProgress" class="progress-fill"></div>
+                </div>
+                <p class="muted" id="assessmentCount">0 assessments completed</p>
+            </article>
+
+            <article class="panel highlight-card">
+                <p class="small-heading">STRONGEST SKILL</p>
+                <h2 id="strongestSkill">--</h2>
+                <div class="highlight-score" id="strongestScore">--</div>
+                <p class="muted">Highest average performance</p>
+            </article>
+
+            <article class="panel highlight-card">
+                <p class="small-heading">IMPROVEMENT PRIORITY</p>
+                <h2 id="weakestSkill">--</h2>
+                <div class="highlight-score" id="weakestScore">--</div>
+                <p class="muted">Skill to focus on next</p>
+            </article>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <span class="eyebrow">01 / PERFORMANCE</span>
+                <h2>Skill-wise Analysis</h2>
+            </div>
+            <div id="skillAnalysis" class="skill-grid"></div>
+        </section>
+        <section class="section">
+    <div class="section-heading">
+        <span class="eyebrow">02 / SKILL INTELLIGENCE</span>
+        <h2>Skill Intelligence Radar</h2>
+        <p class="muted">
+            Visual comparison of your four core skill performances.
+        </p>
+    </div>
+
+    <div class="panel radar-panel">
+        <div id="skillRadar"></div>
+        <p class="muted radar-note">
+            Radar scores are calculated from your recorded assessment averages.
+            Unattempted skills are shown as 0.
+        </p>
+    </div>
+</section>
+
+        <section class="section">
+            <div class="section-heading">
+                <span class="eyebrow">02 / ACTION PLAN</span>
+                <h2>Personalized Improvement Roadmap</h2>
+            </div>
+            <div id="roadmap" class="roadmap-list"></div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <span class="eyebrow">03 / CAREER DIRECTION</span>
+                <h2>Potential Career Paths</h2>
+                <p class="muted">Suggestions based on your assessed skills, not a guarantee of professional qualification.</p>
+            </div>
+            <div id="careerPaths" class="career-grid"></div>
+        </section>
+
+        <section class="panel next-assessment">
+            <div>
+                <span class="eyebrow">04 / NEXT STEP</span>
+                <h2>Your Next Assessment</h2>
+                <p id="nextRecommendation">Loading recommendation...</p>
+            </div>
+            <button id="nextAssessmentBtn" class="primary-btn">Start Assessment →</button>
+        </section>
+
+        <div class="download-area">
+            <button id="downloadReportBtn" class="primary-btn">Download Intelligence Report PDF</button>
+            <p id="pdfMessage" class="muted"></p>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    TALENTPROOF AI © 2026 | Discover Your Skills. Build Your Future.
+</footer>
+
+<script src=".js/jspdf.umd.min.js"></script>
+<script type="module" src=".js/intelligence.js"></script>
+
+</body>
+</html>

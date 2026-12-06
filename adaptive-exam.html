@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <title>AI Adaptive Examination | TALENTPROOF AI</title>
+
+    <link rel="stylesheet" href="css/assessment.css">
+    <link rel="stylesheet" href="css/adaptive-exam.css">
+
+    <script type="module" src=".js/adaptive-exam.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="assessment-header">
+
+        <a href="dashboard.html" class="logo">
+
+            <img
+                src="images/talentproof-logo-mark.png"
+                alt="TALENTPROOF AI Logo"
+                class="brand-logo-icon"
+            >
+
+            <span>TALENT<span class="accent">PROOF</span> AI</span>
+
+        </a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="assessment.html">Skills</a>
+            <a href="index.html">Home</a>
+            <button id="logoutBtn" type="button">Logout</button>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="adaptive-container">
+
+        <!-- HERO -->
+        <section class="adaptive-hero">
+
+            <span class="section-tag">
+                NEXT-GENERATION AI ASSESSMENT
+            </span>
+
+            <h1>
+                AI Adaptive
+                <span>Examination</span>
+            </h1>
+
+            <p>
+                Experience intelligent skill testing.
+                AI adjusts question difficulty according to your performance.
+            </p>
+
+            <div class="adaptive-highlights">
+
+                <span>🤖 AI-Powered Questions</span>
+                <span>📊 Dynamic Difficulty</span>
+                <span>🎯 10 Smart Questions</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXAM SETUP -->
+        <section class="adaptive-panel" id="setupSection">
+
+            <div class="adaptive-heading">
+
+                <span class="section-tag">
+                    EXAM CONFIGURATION
+                </span>
+
+                <h2>Configure Your Examination</h2>
+
+                <p>
+                    Select your professional skill and assessment topic.
+                </p>
+
+            </div>
+
+
+            <div class="adaptive-form">
+
+                <div class="form-group">
+
+                    <label for="skillSelect">
+                        Select Skill
+                    </label>
+
+                    <select id="skillSelect" required>
+
+                        <option value="">
+                            Choose Your Skill
+                        </option>
+
+                        <option value="Digital Marketing">
+                            Digital Marketing
+                        </option>
+
+                        <option value="Graphic Designing">
+                            Graphic Designing
+                        </option>
+
+                        <option value="Website Designing">
+                            Website Designing
+                        </option>
+
+                        <option value="Video Editing">
+                            Video Editing
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="assessmentSelect">
+                        Select Assessment
+                    </label>
+
+                    <select id="assessmentSelect" required disabled>
+
+                        <option value="">
+                            First Select Your Skill
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- EXAM INFORMATION -->
+                <div class="exam-info-grid">
+
+                    <div class="exam-info-card">
+
+                        <span>🧠</span>
+
+                        <strong>AI Adaptive</strong>
+
+                        <small>Smart Question Engine</small>
+
+                    </div>
+
+
+                    <div class="exam-info-card">
+
+                        <span>🔢</span>
+
+                        <strong>10 Questions</strong>
+
+                        <small>Dynamic Assessment</small>
+
+                    </div>
+
+
+                    <div class="exam-info-card">
+
+                        <span>📈</span>
+
+                        <strong>3 Difficulty Levels</strong>
+
+                        <small>Beginner to Advanced</small>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    id="startExamBtn"
+                    class="adaptive-primary-btn"
+                    type="button"
+                    disabled
+                >
+
+                    Start AI Examination →
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUIZ SECTION -->
+        <section
+            class="adaptive-panel"
+            id="examSection"
+            hidden
+        >
+
+            <div class="exam-topbar">
+
+                <div>
+
+                    <span class="section-tag">
+                        LIVE AI EXAMINATION
+                    </span>
+
+                    <h2 id="examTitle">
+                        Adaptive Assessment
+                    </h2>
+
+                </div>
+
+
+                <div
+                    class="difficulty-badge"
+                    id="difficultyBadge"
+                >
+                    BEGINNER
+                </div>
+
+            </div>
+
+
+            <!-- PROGRESS -->
+            <div class="exam-progress-area">
+
+                <div class="progress-labels">
+
+                    <span id="questionCounter">
+                        Question 1 of 10
+                    </span>
+
+                    <span id="progressPercent">
+                        10%
+                    </span>
+
+                </div>
+
+
+                <div class="progress-track">
+
+                    <div id="progressBar"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION -->
+            <div id="questionContainer">
+
+                <span id="questionDifficulty"></span>
+
+                <h3 id="questionText">
+                    Loading question...
+                </h3>
+
+                <div id="optionsContainer"></div>
+
+            </div>
+
+
+            <!-- FEEDBACK -->
+            <div
+                id="answerFeedback"
+                aria-live="polite"
+            ></div>
+
+
+            <!-- SUBMIT -->
+            <button
+                id="submitAnswerBtn"
+                class="adaptive-primary-btn"
+                type="button"
+                disabled
+            >
+
+                Submit Answer →
+
+            </button>
+
+        </section>
+
+
+        <!-- RESULT SECTION -->
+        <section
+            class="adaptive-panel"
+            id="resultSection"
+            hidden
+        >
+
+            <div class="result-content">
+
+                <span class="section-tag">
+                    EXAMINATION COMPLETED
+                </span>
+
+                <h2>
+                    AI Assessment Results
+                </h2>
+
+
+                <div
+                    class="result-score"
+                    id="finalScore"
+                >
+                    0%
+                </div>
+
+
+                <p id="resultMessage"></p>
+
+
+                <div class="exam-result-stats">
+
+                    <div>
+
+                        <strong id="correctAnswers">
+                            0
+                        </strong>
+
+                        <span>Correct Answers</span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong id="totalAnswers">
+                            10
+                        </strong>
+
+                        <span>Total Questions</span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong id="finalLevel">
+                            Beginner
+                        </strong>
+
+                        <span>Final Difficulty</span>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    id="restartExamBtn"
+                    class="adaptive-primary-btn"
+                    type="button"
+                >
+
+                    Start Another Examination
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SYSTEM MESSAGE -->
+        <div
+            id="adaptiveMessage"
+            role="status"
+            aria-live="polite"
+        ></div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="assessment-footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+
+                <img
+                    src="images/talentproof-logo-mark.png"
+                    alt="TALENTPROOF AI Logo"
+                    class="brand-logo-icon"
+                >
+
+                <span>
+                    TALENT<span class="accent">PROOF</span> AI
+                </span>
+
+            </a>
+
+
+            <p>
+                Prove Your Skills. Show Your Talent. Build Your Future.
+            </p>
+
+
+            <div class="footer-bottom">
+
+                © <span id="currentYear"></span>
+                TALENTPROOF AI. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

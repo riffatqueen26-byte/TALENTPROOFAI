@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | TALENTPROOF AI</title>
+
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>TALENTPROOF <span>AI</span></h2>
+            <p>Admin Panel</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="admin-dashboard.html" class="active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="#usersSection">
+                <span>👥</span> Users
+            </a>
+
+            <a href="#assessmentsSection">
+                <span>📝</span> Assessments
+            </a>
+
+            <a href="#certificatesSection">
+                <span>🎓</span> Certificates
+            </a>
+
+            <a href="index.html">
+                <span>🏠</span> Visit Website
+            </a>
+
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">
+            ↪ Logout
+        </button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Welcome to TALENTPROOF AI Management Panel</p>
+            </div>
+
+            <div class="admin-profile">
+                <span class="admin-icon">👤</span>
+
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Admin Panel</small>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD OVERVIEW -->
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Platform Overview</h2>
+                <p>Monitor your platform performance</p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <h3>Total Users</h3>
+                    <h2 id="totalUsers">--</h2>
+                    <p>Registered users</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">📝</div>
+                    <h3>Total Assessments</h3>
+                    <h2 id="totalAssessments">--</h2>
+                    <p>Completed assessments</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🎓</div>
+                    <h3>Total Certificates</h3>
+                    <h2 id="totalCertificates">--</h2>
+                    <p>Certificates issued</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <h3>Average Score</h3>
+                    <h2 id="averageScore">--</h2>
+                    <p>Overall performance</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ADMIN ANALYTICS -->
+        <section class="analytics-section">
+
+            <div class="section-header">
+                <h2>Assessment Analytics</h2>
+                <p>Skill-wise assessment performance overview</p>
+            </div>
+
+            <!-- DOWNLOAD ADMIN REPORT -->
+            <div class="report-download-box">
+
+                <div>
+                    <h3>Analytics Report</h3>
+                    <p>Download your admin dashboard statistics as PDF.</p>
+                </div>
+
+                <button type="button" id="downloadAdminReport">
+                    📄 Download PDF Report
+                </button>
+
+            </div>
+
+
+            <!-- DATE-WISE ANALYTICS -->
+            <section class="analytics-section">
+
+                <div class="section-header">
+                    <h2>Assessment Activity</h2>
+                    <p>Monitor daily assessment activity</p>
+                </div>
+
+                <div class="chart-card">
+
+                    <div class="activity-header">
+                        <h3>Daily Assessments</h3>
+
+                        <select id="activityFilter">
+                            <option value="7">Last 7 Days</option>
+                            <option value="30">Last 30 Days</option>
+                        </select>
+                    </div>
+
+                    <canvas id="dailyAssessmentChart"></canvas>
+
+                </div>
+
+            </section>
+
+
+            <!-- CHARTS GRID -->
+            <div class="charts-grid">
+
+                <div class="chart-card">
+                    <h3>Assessments by Skill</h3>
+                    <canvas id="skillAssessmentChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Average Score by Skill</h3>
+                    <canvas id="skillScoreChart"></canvas>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- USERS SECTION -->
+        <section class="content-section" id="usersSection">
+
+            <div class="section-heading">
+                <h2>User Management</h2>
+                <p>Registered platform users</p>
+            </div>
+
+            <!-- USER SEARCH -->
+            <div class="user-search-box">
+
+                <input
+                    type="search"
+                    id="userSearchInput"
+                    placeholder="Search users by name or email..."
+                >
+
+            </div>
+
+            <!-- USERS TABLE -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>User Name</th>
+                            <th>Email</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="usersTableBody">
+
+                        <tr>
+                            <td colspan="4">
+                                User information will appear here.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+        <!-- USER PROFILE DETAILS MODAL -->
+
+<div id="userDetailsModal" class="user-details-modal">
+
+    <div class="user-details-content">
+
+        <div class="user-details-header">
+            <h2>User Profile Details</h2>
+
+            <button id="closeUserModal" type="button">
+                &times;
+            </button>
+        </div>
+
+        <div id="userDetailsBody">
+
+            <p>User details will appear here.</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+        <!-- ASSESSMENTS SECTION -->
+        <section class="content-section" id="assessmentsSection">
+
+            <div class="section-heading">
+                <h2>Recent Assessments</h2>
+                <p>Latest assessment performance</p>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Student</th>
+                            <th>Skill</th>
+                            <th>Score</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="assessmentsTableBody">
+
+                        <tr>
+                            <td colspan="4">
+                                Assessment information will appear here.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- CERTIFICATES SECTION -->
+        <section class="content-section" id="certificatesSection">
+
+            <div class="section-heading">
+                <h2>Certificate Overview</h2>
+                <p>Recently issued achievement certificates</p>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Certificate ID</th>
+                            <th>Student</th>
+                            <th>Skill</th>
+                            <th>Score</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="certificatesTableBody">
+
+                        <tr>
+                            <td colspan="4">
+                                Certificate information will appear here.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <p>
+                © <span id="currentYear"></span>
+                TALENTPROOF AI. All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- CHART.JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- jsPDF -->
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+
+    <!-- ADMIN JAVASCRIPT -->
+    <script type="module" src="js/admin-dashboard.js"></script>
+
+</body>
+</html>

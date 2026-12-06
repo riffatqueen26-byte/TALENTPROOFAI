@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Career Predictor 2050 | TALENTPROOF AI</title>
+
+    <link rel="stylesheet" href="css/career.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <a href="dashboard.html" class="brand">
+        <img src="images/favicon.png" alt="TALENTPROOF AI Logo" class="brand-logo">
+        <span class="brand-name">
+            TALENT<span class="proof">PROOF</span> AI
+        </span>
+    </a>
+
+    <a href="dashboard.html" class="back-btn">
+        ← Dashboard
+    </a>
+</header>
+
+<main class="container">
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <span class="eyebrow">FUTURE 2050 • AI CAREER TECHNOLOGY</span>
+
+        <h1>
+            AI Career <span>Predictor 2050</span>
+        </h1>
+
+        <p>
+            Discover your future career possibilities through
+            AI-powered skill analysis and intelligent career matching.
+        </p>
+
+        <div class="student-line">
+            <span id="studentName">Loading student...</span>
+            <span id="reportDate"></span>
+        </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro-card panel">
+        <div>
+            <span class="eyebrow">YOUR FUTURE STARTS HERE</span>
+            <h2>Discover Your Career Potential</h2>
+
+            <p>
+                Our intelligent career prediction system analyzes your
+                assessment performance, identifies your strengths and
+                recommends career paths aligned with your skills.
+            </p>
+        </div>
+
+        <div class="future-icon">🚀</div>
+    </section>
+
+    <!-- PREDICTION ACTION -->
+    <section class="prediction-section panel">
+
+        <span class="eyebrow">01 / CAREER ANALYSIS</span>
+
+        <h2>Generate Your Career Predictions</h2>
+
+        <p>
+            Analyze your completed assessments to discover suitable
+            career opportunities and future skill requirements.
+        </p>
+
+        <button id="generatePredictionBtn" class="primary-btn">
+            Generate AI Career Prediction →
+        </button>
+
+        <p id="predictionMessage" class="muted"></p>
+
+    </section>
+
+    <!-- LOADING AND ERROR -->
+    <div id="loadingState" class="message-card hidden">
+        Analyzing your skills and predicting career opportunities...
+    </div>
+
+    <div id="errorState" class="message-card error hidden"></div>
+
+    <!-- RESULTS -->
+    <div id="predictionResults" class="hidden">
+
+        <!-- CAREER READINESS -->
+        <section class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">02 / CAREER READINESS</span>
+                <h2>Your Career Readiness Score</h2>
+            </div>
+
+            <div class="panel readiness-card">
+
+                <div class="readiness-score" id="readinessScore">
+                    --%
+                </div>
+
+                <h3 id="readinessLevel">Career Readiness</h3>
+
+                <p id="readinessMessage">
+                    Your career readiness analysis will appear here.
+                </p>
+
+                <div class="progress-track">
+                    <div id="readinessProgress" class="progress-fill"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CAREER MATCHES -->
+        <section class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">03 / YOUR FUTURE CAREERS</span>
+                <h2>Recommended Career Paths</h2>
+
+                <p class="muted">
+                    Career suggestions based on your assessed skills.
+                </p>
+            </div>
+
+            <div id="careerMatches" class="career-grid"></div>
+
+        </section>
+
+        <!-- SKILL GAP -->
+        <section class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">04 / SKILL INTELLIGENCE</span>
+                <h2>Your Skill Gap Analysis</h2>
+            </div>
+
+            <div id="skillGapAnalysis" class="skill-grid"></div>
+
+        </section>
+
+        <!-- FUTURE TRENDS -->
+        <section class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">05 / FUTURE 2050</span>
+                <h2>Emerging Career Opportunities</h2>
+            </div>
+
+            <div id="futureCareerTrends" class="career-grid"></div>
+
+        </section>
+
+        <!-- LEARNING ROADMAP -->
+        <section class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">06 / YOUR ACTION PLAN</span>
+                <h2>Personalized Career Roadmap</h2>
+            </div>
+
+            <div id="careerRoadmap" class="roadmap-list"></div>
+
+        </section>
+
+        <!-- PDF DOWNLOAD -->
+        <section class="panel download-area">
+
+            <div>
+                <span class="eyebrow">YOUR FUTURE REPORT</span>
+                <h2>Career Prediction Report</h2>
+
+                <p class="muted">
+                    Download your personalized career analysis.
+                </p>
+            </div>
+
+            <button id="downloadCareerPDF" class="primary-btn">
+                Download Career Report PDF
+            </button>
+
+            <p id="pdfMessage" class="muted"></p>
+
+        </section>
+
+    </div>
+
+</main>
+
+<footer>
+    TALENTPROOF AI © 2026 |
+    Discover Your Skills. Build Your Future.
+</footer>
+
+<script src=".js/jspdf.umd.min.js"></script>
+<script type="module" src=".js/career.js"></script>
+
+</body>
+</html>

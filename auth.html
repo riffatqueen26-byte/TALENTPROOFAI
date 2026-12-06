@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login & Signup | TALENTPROOF AI</title>
+
+    <link rel="stylesheet" href="css/auth.css">
+
+    <script type="module" src=".js/auth.js"></script>
+</head>
+
+<body>
+
+    <main class="auth-container">
+
+        <div class="logo">
+            TALENT<span>PROOF</span> AI
+        </div>
+
+        <p class="subtitle">
+            Prove Your Skills. Build Your Future.
+        </p>
+
+        <div class="tabs">
+            <button id="loginTab" class="active" type="button">
+                Login
+            </button>
+
+            <button id="signupTab" type="button">
+                Sign Up
+            </button>
+        </div>
+
+        <!-- LOGIN FORM -->
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label for="loginEmail">Email Address</label>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Login to Account
+            </button>
+
+        </form>
+
+        <!-- SIGNUP FORM -->
+
+        <form id="signupForm" class="hidden">
+
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="signupEmail">Email Address</label>
+
+                <input
+                    type="email"
+                    id="signupEmail"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="signupPassword">Password</label>
+
+                <input
+                    type="password"
+                    id="signupPassword"
+                    placeholder="Minimum 6 characters"
+                    minlength="6"
+                    autocomplete="new-password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Create Account
+            </button>
+
+        </form>
+
+        <div
+            id="message"
+            class="message"
+            role="status"
+            aria-live="polite">
+        </div>
+
+        <a href="index.html" class="back-link">
+            ← Back to Homepage
+        </a>
+
+    </main>
+
+</body>
+</html>

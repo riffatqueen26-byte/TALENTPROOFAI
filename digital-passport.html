@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Skill Passport | TALENTPROOF AI</title>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/digital-passport.css">
+
+    <script src=".js/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+    
+<header class="navbar">
+    <div class="container nav-wrapper">
+
+        <a href="index.html" class="logo">
+            <img
+                src="images/talentproof-logo-mark.png"
+                alt="TALENTPROOF AI Logo"
+                class="brand-logo-icon"
+            >
+            <span>TALENT<span class="accent">PROOF</span> AI</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="assessment.html">Skills</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="about.html">About</a>
+            <a href="verify-certificate.html">Verify Certificate</a>
+            <a href="intelligence.html">Intelligence</a>
+            <a href="adaptive-exam.html">Exam</a>
+            <a href="digital-passport.html">Digital Passport</a>
+            <a href="career.html">Career</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="auth.html" class="btn btn-outline">Log In</a>
+            <a href="auth.html" class="btn btn-primary">Get Started ↗</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle menu">☰</button>
+
+    </div>
+</header>
+
+<div class="passport-page-header">
+    <div>
+        <span class="passport-tag">TALENTPROOF AI</span>
+        <h1>Digital Skill Passport</h1>
+        <p>Your individual assignment achievements and verified skill records.</p>
+    </div>
+
+    <a href="dashboard.html" class="back-dashboard-btn">
+        ← Back to Dashboard
+    </a>
+</div>
+
+
+    <main class="passport-main">
+
+        <section class="passport-intro">
+            <h2>My Assignment Passports</h2>
+            <p>
+                Each completed assessment has its own digital passport.
+                View your achievement details and download its individual PDF.
+            </p>
+        </section>
+
+        <section class="passport-summary">
+            <div class="passport-stat">
+                <span id="totalPassports">0</span>
+                <p>Total Passports</p>
+            </div>
+
+            <div class="passport-stat">
+                <span id="verifiedPassports">0</span>
+                <p>Verified Passports</p>
+            </div>
+
+            <div class="passport-stat">
+                <span id="completedPassports">0</span>
+                <p>Completed Assignments</p>
+            </div>
+        </section>
+
+        <section class="passport-list-section">
+
+            <div class="passport-section-heading">
+                <h2>My Skill Records</h2>
+                <span>INDIVIDUAL RECORDS</span>
+            </div>
+
+            <div id="passportLoading" class="passport-message">
+                Loading your assignment passports...
+            </div>
+
+            <div id="passportError" class="passport-message error-message"></div>
+
+            <div id="assignmentPassports" class="assignment-passports-grid">
+            </div>
+
+            <div id="noPassports" class="passport-message" style="display:none;">
+                <h3>No Completed Assignments Yet</h3>
+                <p>Complete an assessment to generate your Digital Skill Passport.</p>
+                <a href="assessment.html">Explore Assessments →</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="passport-footer">
+        TALENTPROOF AI © 2026 | Digital Skills. Verified Achievements.
+    </footer>
+
+    <script type="module" src=".js/digital-passport.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | TALENTPROOF AI</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+
+    <a href="index.html" class="logo">
+        <img
+            src="images/talentproof-logo-mark.png"
+            alt="TALENTPROOF AI Logo"
+            class="brand-logo-icon"
+        >
+        <span>TALENT<span class="accent">PROOF</span> AI</span>
+    </a>
+
+    <button id="logoutBtn">Logout</button>
+
+</header>
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+
+            <h1>Welcome to TALENTPROOF AI!</h1>
+
+            <p id="userName">Loading your profile...</p>
+
+            <p>
+                Prove Your Skills. Show Your Talent. Build Your Future.
+            </p>
+
+        </section>
+
+        
+<section class="dashboard-stats">
+
+    <div class="stat-card">
+        <h3 id="availableSkillsCount">04</h3>
+        <p>Available Skills</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="assessmentsCompletedCount">00</h3>
+        <p>Assessments Completed</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="verifiedSkillsCount">00</h3>
+        <p>Verified Skills</p>
+    </div>
+
+</section>
+
+<!-- SKILL INTELLIGENCE REPORT -->
+<section class="intelligence-promo">
+    <div>
+        <span class="intelligence-label">NEW FEATURE • CAREER ANALYTICS</span>
+        <h2>AI Skill Intelligence Report</h2>
+        <p>
+            Discover your strongest skills, improvement areas,
+            personalized roadmap and potential career paths.
+        </p>
+    </div>
+
+    <a href="intelligence.html" class="intelligence-btn">
+        Explore Intelligence Report →
+    </a>
+</section>
+
+<!-- AI CAREER PREDICTOR 2050 -->
+
+<div class="feature-card career-predictor-card">
+
+    <div class="feature-icon">🚀</div>
+
+    <span class="feature-badge">FUTURE 2050</span>
+
+    <h3>AI Career Predictor 2050</h3>
+
+    <p>
+        Discover your future career possibilities through
+        intelligent skill analysis and career matching.
+    </p>
+
+    <a href="career.html" class="feature-btn">
+        Explore Career Prediction →
+    </a>
+
+</div>
+
+
+<!-- DIGITAL SKILL PASSPORT CARD -->
+
+<div class="digital-passport-card">
+
+    <span class="feature-badge">
+        DIGITAL IDENTITY
+    </span>
+
+    <h3>🎓 Digital Skill Passport</h3>
+
+    <p>
+        Showcase your verified skills, assessment achievements,
+        certificates and professional skill profile.
+    </p>
+
+    <a href="digital-passport.html" class="feature-btn">
+        View My Passport →
+    </a>
+
+</div>
+
+
+
+        <section class="skills-section">
+
+            <h2>Explore Your Skills</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3>Digital Marketing</h3>
+                    <p>Test your digital marketing knowledge.</p>
+
+                    <button class="assessment-btn"
+                        data-skill="Digital Marketing">
+                        Start Assessment →
+                    </button>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Graphic Designing</h3>
+                    <p>Show your creative design abilities.</p>
+
+                    <button class="assessment-btn"
+                        data-skill="Graphic Designing">
+                        Start Assessment →
+                    </button>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Website Designing</h3>
+                    <p>Demonstrate your web development skills.</p>
+
+                    <button class="assessment-btn"
+                        data-skill="Website Designing">
+                        Start Assessment →
+                    </button>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Video Editing</h3>
+                    <p>Show your video editing expertise.</p>
+
+                    <button class="assessment-btn"
+                        data-skill="Video Editing">
+                        Start Assessment →
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+           <a href="index.html" class="logo">
+    <img
+        src="images/talentproof-logo-mark.png"
+        alt="TALENTPROOF AI Logo"
+        class="brand-logo-icon"
+    >
+    <span>TALENT<span class="accent">PROOF</span> AI</span>
+</a>
+
+            <p>
+                Prove Your Skills. Show Your Talent. Build Your Future.
+            </p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="assessment.html">Skills</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+                <a href="verify-certificate.html">Verify Certificate</a>
+                 <a href="intelligence.html">Intelligence</a>
+                <a href="adaptive-exam.html">Exam</a>
+                <a href="digital-passport.html">Digital Passport</a>
+                 <a href="career.html">Career</a>
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 TALENTPROOF AI. All rights reserved.
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- PDF Library: Must load before dashboard.js -->
+    <script src=".js/jspdf.umd.min.js"></script>
+
+    <!-- Dashboard JavaScript -->
+    <script type="module" src=".js/dashboard.js"></script>
+
+    <!-- Assessment Buttons -->
+    <script>
+        const assessmentButtons =
+            document.querySelectorAll(".assessment-btn");
+
+        assessmentButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                const skill = button.dataset.skill;
+
+                window.location.href =
+                    "assessment.html?skill=" +
+                    encodeURIComponent(skill);
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>
