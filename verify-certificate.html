@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Certificate Verification | TALENTPROOF AI</title>
+
+    <link rel="stylesheet" href="css/verify-certificate.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                TALENTPROOF <span>AI</span>
+            </a>
+
+            <a href="index.html" class="home-link">
+                Back to Home
+            </a>
+
+        </div>
+    </header>
+
+    <main class="verification-section">
+
+        <div class="verification-card">
+
+            <div class="verification-icon">🎓</div>
+
+            <span class="section-label">
+                TALENTPROOF AI
+            </span>
+
+            <h1>Certificate Verification</h1>
+
+            <p class="description">
+                Verify the authenticity of a TALENTPROOF AI
+                achievement certificate using its unique Certificate ID.
+            </p>
+
+            <form id="verificationForm">
+
+                <label for="certificateID">
+                    Enter Certificate ID
+                </label>
+
+                <input
+                    type="text"
+                    id="certificateID"
+                    placeholder="Example: TPAI-12345678-ABCD"
+                    required
+                >
+
+                <button type="submit" id="verifyBtn">
+                    Verify Certificate
+                </button>
+
+            </form>
+
+            <div id="verificationResult" class="verification-result"></div>
+
+            <p class="security-note">
+                Official TALENTPROOF AI Certificate Verification Portal
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>
+            © <span id="currentYear"></span>
+            TALENTPROOF AI. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script type="module" src=".js/verify-certificate.js"></script>
+
+</body>
+</html>
